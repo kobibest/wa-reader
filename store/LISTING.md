@@ -1,7 +1,7 @@
-# Chrome Web Store – טקסטים להעתקה (גרסה 2.3.1)
+# Chrome Web Store – טקסטים להעתקה (גרסה 2.3.2)
 
 ## Package
-מעלים את `wa-reader-2.3.1.zip` מדף ה-Release ב-GitHub, **כעדכון לפריט הקיים** (Package ← Upload new package), לא כפריט חדש: רק כך המזהה `pihiihgmfgefkneahjhmeamnmlfapmfp` נשמר, וההרחבה ל-Claude Desktop מקבלת אותו. הקובץ בנוי בלי השדה `key`. את `wa-reader-test-2.3.1.zip` לא מעלים, הוא לבדיקה בלבד.
+מעלים את `wa-reader-2.3.2.zip` מדף ה-Release ב-GitHub, **כעדכון לפריט הקיים** (Package ← Upload new package), לא כפריט חדש: רק כך המזהה `pihiihgmfgefkneahjhmeamnmlfapmfp` נשמר, וההרחבה ל-Claude Desktop מקבלת אותו. הקובץ בנוי בלי השדה `key`. את `wa-reader-test-2.3.2.zip` לא מעלים, הוא לבדיקה בלבד.
 
 ## Store listing
 
